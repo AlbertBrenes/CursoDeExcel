@@ -1,0 +1,23 @@
+CURSO DE EXCEL - SITIO PARA GITHUB PAGES
+
+Contenido de esta carpeta:
+  index.html   -> la página (no la renombres)
+  archivos/    -> los ejercicios y soluciones (Principiante, Intermedio, Avanzado) y los ZIP de cada nivel
+
+CÓMO PUBLICARLO EN GITHUB PAGES
+1. Crea un repositorio nuevo en GitHub (por ejemplo: excel-desde-cero). Puede ser público.
+2. Sube TODO el contenido de esta carpeta a la raíz del repositorio: index.html y la carpeta archivos
+   (en GitHub: Add file > Upload files, arrastra index.html y la carpeta archivos, y presiona Commit changes).
+3. Ve a Settings > Pages. En "Build and deployment" elige: Source = Deploy from a branch,
+   Branch = main, Folder = / (root). Presiona Save.
+4. Espera 1 o 2 minutos. Tu sitio quedará en:  https://TU-USUARIO.github.io/excel-desde-cero/
+5. Comparte ese enlace: cualquier persona podrá descargar los archivos desde ahí.
+
+SI CAMBIAS LA UBICACIÓN DE LOS ARCHIVOS
+Las rutas están en index.html, en el bloque <script id="data"...>, con el formato "archivos/Principiante/NOMBRE.xlsx".
+Si mueves la carpeta, cambia "archivos/" por la nueva ruta (con buscar y reemplazar en un editor de texto).
+
+NOTAS
+- El progreso ("Marcar como completado") se guarda en el navegador de cada persona.
+- GitHub no permite subir archivos de más de 100 MB; aquí el más grande pesa unos pocos KB.
+- Si no te deja subir una carpeta completa desde la web, puedes usar GitHub Desktop o el comando git.
